@@ -1,0 +1,16 @@
+name: Verify public APK download
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/download.yml']
+permissions: {}
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Download without credentials and verify SHA-256
+        run: |
+          curl -q -fsSL --retry 2 --proto '=https' 'https://github.com/gummayaswanthreddy8309/Connect-Downloads/releases/download/v1.0.5-test.1/Connect.apk' -o Connect.apk
+          echo '082da05266d74c7a5d7629ea9e8f630b635cb43fe9fff98cf491e0b2680b4426  Connect.apk' | sha256sum -c -
