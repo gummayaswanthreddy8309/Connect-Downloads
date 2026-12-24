@@ -1,9 +1,9 @@
 # Connect for Android
 
-**[Download Connect 1.0.5 for Android](https://github.com/gummayaswanthreddy8309/Connect-Downloads/releases/download/v1.0.5-test.1/Connect.apk)** · Android 7.0 or later · 252.4 MiB
+**[Download Connect 1.0.6 for ARM64](https://github.com/gummayaswanthreddy8309/Connect-Downloads/releases/download/v1.0.6-arm64/Connect.apk)** · Android 7.0 or later · 35 MiB
 
-Open Connect.apk on your Android phone and sign in with Google. No GitHub account is required to download the APK.
+If you have the 1.0.5 debug build, save any local-only data and uninstall it before installing this release. The signing key has changed.
 
-This public test uses the staging service and a debug build. Use test data. When reporting an issue, include your device model, Android version and steps to reproduce it. Keep personal information and private conversations out of reports.
+Open Connect.apk and sign in with Google. This public test uses the staging service. Avoid sensitive information when testing or sharing feedback.
 
-[Release notes and checksum](https://github.com/gummayaswanthreddy8309/Connect-Downloads/releases/tag/v1.0.5-test.1)
+[Older universal debug build for other CPUs](https://github.com/gummayaswanthreddy8309/Connect-Downloads/releases/tag/v1.0.5-test.1)
